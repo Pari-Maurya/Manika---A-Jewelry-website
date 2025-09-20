@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Sacramento&display=swap" rel="stylesheet">
+<style>
+  nav{
+  height:80px;
+  width:100%;
+  background-color:  #f8e9e9;
+}
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+nav ul{
+  float:right;
+  list-style-type: none;
+  text-decoration: none;
+}
+nav ul li{
+  display: inline;
+  line-height: 80px;
+}
+nav ul li a{
+  text-decoration: none;
+  color:#d11938;
+  font-size: 20px;
+  padding: 8px 20px;
+  padding-bottom: 20px;
+  align-items: center;
+  font-family: fraunces, serif;
+}
+.logo{
+  height: 60px;
+  width:60px;
+  padding-top: 16px;
+}
+.brand{
+  font-family: "Sacramento", cursive;
+  font-size: 50px;
+  }
+  footer {
+  background-color: #f8e9e9;
+  color: #550000;
+  padding: 20px 0;
+  font-size: 20px;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+.footer-section {
+  flex: 1;
+  margin: 10px;
+}
+.footer-section h3 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-section ul li a {
+  text-decoration: none;
+  color: #550000;
+  display: block;
+  margin: 10px 0;
+  transition: color 0.3s;
+}
+.footer-section ul li a:hover {
+  color: #da1616;
+}
+.contact-section p {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+}
+.contact-section i {
+  margin-right: 12px;
+}
+.qr-code {
+  width: 120px;
+  height: auto;
+  margin: 10px 0;
+}
+.app-links img {
+  width: 120px;
+  margin-right: 10px;
+}
+
+/* Social Media */
+.social-media {
+  text-align: center;
+  margin: 20px 0;
+}
+.social-media a {
+  color: #550000;
+  font-size: 18px;
+  margin: 0 10px;
+  text-decoration: none;
+}
+.social-media a:hover {
+  color: #990000;
+}
+
+/* Payment Methods */
+.payments {
+  text-align: center;
+  margin: 20px 0;
+}
+.payments img {
+  width: 60px;
+  margin: 0 5px;
+}
+
+/* Legal */
+.legal {
+  text-align: center;
+  font-size: 18px;
+  color: #888;
+}
+.legal a {
+  text-decoration: none;
+  color: #550000;
+}
+.legal a:hover {
+  text-decoration: underline;
+}
+.card {
+    flex: 0 0 250px; /* Each card has a fixed width */
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.product-img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.product-title {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 18px;
+    color: #c93d3d;
+    font-weight: bold;
+}
+.old-price {
+    text-decoration: line-through;
+    font-size: 14px;
+    color: #888;
+    margin-left: 8px;
+}
+.card-container{
+  background-color: #f8f8f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    gap: 20px;
+    padding: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.explore-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: #f8f8f8;
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+
+.category {
+    width: 16.66%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.category img {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+
+}
+
+.category p {
+    margin: 10px 0;
+    color:rgb(12, 181, 124);
+    font-size: 20px;
+}
+
+.category a {
+    text-decoration: none;
+    color: #007bff; /* Blue link color */
+}
+.category img:hover{
+  transform: translateY(-5px);
+}
+</style>
+</head>
+<body>
+  <nav>
+    <span>
+      <img src="logo1.png" class="logo">
+    </span>
+    <h1 style="display: inline;" class="brand">Manika</h1>
+    <ul>
+      <li><a href="page.html">Home</a></li>
+      <li><a href="jwellery.html">Jewellery</a></li>
+      <li><a href="login.html" target="_blank">Login/Signup</a></li>
+      <li><a href="#contact-us">Contact us</a></li>
+    </ul>
+  </nav>
+<p style="
+font-style: fraunces,serif;
+font-size: 50px;
+text-align: center;
+margin-top: 48px;
+margin-bottom: 0;
+color: #da1616;
+
+">Our Trendy Items!!</p>
+<div class="card-container">
+  <div class="card">
+    <img src="d1.webp" alt="Surprise Joy Finger Ring" class="product-img">
+    <h3 class="product-title">Surprise Joy Finger Ring</h3>
+    <p class="product-price">₹ 28412 <span class="old-price">₹ 29908</span></p>
+  </div>
+<div class="card">
+    <img src="d2.webp" alt="Vintage Bloom Diamond Stud Earrings" class="product-img">
+    <h3 class="product-title">Vintage Bloom Diamond Stud Earrin...</h3>
+    <p class="product-price">₹ 70942 <span class="old-price">₹ 74676</span></p>
+</div>
+<div class="card">
+    <img src="d3.webp" alt="Fancy Gold and Diamond Nose Pin" class="product-img">
+    <h3 class="product-title">Fancy Gold and Diamond Nose Pin</h3>
+    <p class="product-price">₹ 13299 <span class="old-price">₹ 13999</span></p>
+</div>
+<div class="card">
+    <img src="d4.webp" alt="Sophisticated Glam Drop Earrings" class="product-img">
+    <h3 class="product-title">Sophisticated Glam Drop Earrings</h3>
+    <p class="product-price">₹ 81434 <span class="old-price">₹ 84809</span></p>
+</div>
+</div>
+<div class="card-container">
+  <div class="card">
+    <img src="d1.webp" alt="Surprise Joy Finger Ring" class="product-img">
+    <h3 class="product-title">Surprise Joy Finger Ring</h3>
+    <p class="product-price">₹ 28412 <span class="old-price">₹ 29908</span></p>
+</div>
+
+<!-- Card 2 -->
+<div class="card">
+    <img src="d2.webp" alt="Vintage Bloom Diamond Stud Earrings" class="product-img">
+    <h3 class="product-title">Vintage Bloom Diamond Stud Earrin...</h3>
+    <p class="product-price">₹ 70942 <span class="old-price">₹ 74676</span></p>
+</div>
+
+<!-- Card 3 -->
+<div class="card">
+    <img src="d3.webp" alt="Fancy Gold and Diamond Nose Pin" class="product-img">
+    <h3 class="product-title">Fancy Gold and Diamond Nose Pin</h3>
+    <p class="product-price">₹ 13299 <span class="old-price">₹ 13999</span></p>
+</div>
+
+<!-- Card 4 -->
+<div class="card">
+    <img src="d4.webp" alt="Sophisticated Glam Drop Earrings" class="product-img">
+    <h3 class="product-title">Sophisticated Glam Drop Earrings</h3>
+    <p class="product-price">₹ 81434 <span class="old-price">₹ 84809</span></p>
+</div>
+</div>
+<div class="card-container">
+  <div class="card">
+    <img src="dia2.webp" alt="Surprise Joy Finger Ring" class="product-img">
+    <h3 class="product-title">Surprise Joy Finger Ring</h3>
+    <p class="product-price">₹ 28412 <span class="old-price">₹ 29908</span></p>
+</div>
+<div class="card">
+  <img src="dia3.webp" alt="Sophisticated Glam Drop Earrings" class="product-img">
+  <h3 class="product-title">Sophisticated Glam Drop Earrings</h3>
+  <p class="product-price">₹ 81434 <span class="old-price">₹ 84809</span></p>
+</div>
+<div class="card">
+  <img src="dia4.webp" alt="Sophisticated Glam Drop Earrings" class="product-img">
+  <h3 class="product-title">Sophisticated Glam Drop Earrings</h3>
+  <p class="product-price">₹ 81434 <span class="old-price">₹ 84809</span></p>
+</div>
+<div class="card">
+  <img src="dia1.webp" alt="Sophisticated Glam Drop Earrings" class="product-img">
+  <h3 class="product-title">Sophisticated Glam Drop Earrings</h3>
+  <p class="product-price">₹ 81434 <span class="old-price">₹ 84809</span></p>
+</div>
+</div>
+<p style="font-family: Sacramento, cursive;
+font-size: 50px;
+text-align: center;
+margin-top: 48px;
+margin-bottom: 0;
+">Shop by Category</p>
+<div class="explore-container">
+  <div class="category">
+      <img src="mangalsutra.webp" alt="Mangalsutra">
+      <p>Mangalsutras</p>
+      <a href="#">Explore ></a>
+  </div>
+  <div class="category">
+      <img src="fod-gold-coins.jpg " alt="Gold Coins">
+      <p>Gold Coins</p>
+      <a href="#">Explore ></a>
+  </div>
+  <div class="category">
+      <img src="earrings-25-11-24.webp" alt="Earrings">
+      <p>Earrings</p>
+      <a href="#">Explore ></a>
+  </div>
+  <div class="category">
+      <img src="rings.webp" alt="Finger Rings">
+      <p>Finger Rings</p>
+      <a href="#">Explore ></a>
+  </div>
+  <div class="category">
+      <img src="pendants.webp" alt="Pendants">
+      <p>Pendants</p>
+      <a href="#">Explore ></a>
+  </div>
+  <div class="category">
+      <img src="nosepins.webp" alt="Nose Pins">
+      <p>Nose Pins</p>
+      <a href="#">Explore ></a>
+  </div>
+
+  <div class="category">
+      <img src="chains.webp" alt="Chains">
+      <p>Chains</p>
+      <a href="#">Explore ></a>
+  </div>
+  <div class="category">
+      <img src="bracelet.webp" alt="Bracelets">
+      <p>Bracelets</p>
+      <a href="#">Explore ></a>
+  </div>
+  <div class="category">
+      <img src="bangle.jpg" alt="Bangles">
+      <p>Bangles</p>
+      <a href="#">Explore ></a>
+  </div>
+  <div class="category">
+      <img src="necklace.webp" alt="Neckwear">
+      <p>Neckwear</p>
+      <a href="#">Explore ></a>
+  </div>
+  <div class="category">
+      <img src="necklace-set.jpg" alt="Necklace Set">
+      <p>Necklace Set</p>
+      <a href="#">Explore ></a>
+  </div>
+  <div class="category">
+      <img src="pendant-earring-set.webp" alt="Pendant Sets">
+      <p>Pendant Sets</p>
+      <a href="#">Explore ></a>
+  </div>
+</div>
+<section class="contact-us" id="contact-us">
+<footer>
+  <div class="footer-container">
+      <div class="footer-section">
+          <h3>Useful Links</h3>
+          <ul>
+              <li><a href="#">Delivery Information</a></li>
+              <li><a href="#">International Shipping</a></li>
+              <li><a href="#">Payment Options</a></li>
+              <li><a href="#">Track your Order</a></li>
+              <li><a href="#">Returns</a></li>
+              <li><a href="#">Find a Store</a></li>
+          </ul>
+      </div>
+      <div class="footer-section">
+          <h3>Information</h3>
+          <ul>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Offers & Contest Details</a></li>
+              <li><a href="#">Help & FAQs</a></li>
+              <li><a href="#">About Manika</a></li>
+          </ul>
+      </div>
+      <div class="footer-section contact-section">
+          <h3>Contact Us</h3>
+          <p><i class="far fa-envelope"></i> Write to Us</p>
+          <p><i class="fas fa-phone"></i> 1800-266-0123</p>
+          <p><i class="far fa-comments"></i> Chat with Us</p>
+      </div>
+  </div>
+  <div class="social-media">
+      <h4>Follow Us On</h4>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+  </div>
+  <div class="payments">
+      <img src="visa.jpg" alt="Visa">
+      <img src="mastercard.png" alt="MasterCard">
+      <img src="paypal.png" alt="PayPal">
+      <img src="rupay.jpg" alt="RuPay">
+      <img src="axis-bank.png" alt="Axis Bank">
+      <img src="icici.png" alt="ICICI Bank">
+  </div>
+  <div class="legal">
+      <p>&copy; 2024 Titan Company Limited. All Rights Reserved.</p>
+      <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a> | <a href="#">Disclaimer</a></p>
+  </div>
+</footer>
+</section>
+</body>
+</html>

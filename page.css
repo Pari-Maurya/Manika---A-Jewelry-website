@@ -1,0 +1,317 @@
+nav{
+  height:80px;
+  width:100%;
+  background-color: #f8e9e9;
+}
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+nav ul{
+  float:right;
+  list-style-type: none;
+  text-decoration: none;
+}
+nav ul li{
+  display: inline;
+  line-height: 80px;
+}
+nav ul li a{
+  text-decoration: none;
+  color: #d11938;
+  font-size: 20px;
+  padding: 8px 20px;
+  padding-bottom: 20px;
+  align-items: center;
+  font-family: fraunces, serif;
+}
+.logo{
+  padding-top: 16px;
+  height: 60px;
+  width:60px;
+  
+}
+.brand{
+  font-family: "Sacramento", cursive;
+  font-size: 50px;
+}
+.backimage{
+  background-image: url("Manika.png"); 
+  background-color: #cccccc; 
+  height: 500px; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  border-radius: 20px;
+  margin-top: 8px;
+}
+.container {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 30px;
+  background-color: #c67583; 
+  color: white;
+  font-size: 18px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  margin-top: 380px;
+  margin-left: 1030px;
+}
+
+.button:hover {
+  background-color: #b36473; 
+  transform: translateY(-3px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.3);
+}
+.slogan{
+  color: #832729;
+  font-size: 32px;
+  align-items: center;
+  margin-left: 500px;
+  font-family: fraunces, serif;
+}
+.product {
+  width: 230px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-bottom: 80px;
+  margin-top: 60px;
+  
+}
+
+.product:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.product img {
+  max-width: 100%;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.product-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin: 10px 0 5px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.product-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #e91e63;
+}
+
+.product-old-price {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+  margin-left: 10px;
+}
+.all-products{
+  display: flex;
+  justify-content: space-between;
+  margin-left: 40px;
+  margin-right: 40px;
+  margin-bottom: 50px;
+}
+.new{
+  font-size: 28px;
+  color: #d25066;
+  text-align: center;
+  margin-bottom: 10px;
+  padding-top: 30px;
+  font-style: bold;
+  font-family: fraunces, serif;
+}
+.arrival{
+  background-color: #EFE3E3;
+}
+.instagram{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 15px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 10px;
+}
+
+footer {
+  background-color: #f8e9e9;
+  color: #550000;
+  padding: 20px 0;
+  font-size: 20px;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+.footer-section {
+  flex: 1;
+  margin: 10px;
+}
+.footer-section h3 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-section ul li a {
+  text-decoration: none;
+  color: #550000;
+  display: block;
+  margin: 10px 0;
+  transition: color 0.3s;
+}
+.footer-section ul li a:hover {
+  color: #da1616;
+}
+.contact-section p {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+}
+.contact-section i {
+  margin-right: 12px;
+}
+.qr-code {
+  width: 120px;
+  height: auto;
+  margin: 10px 0;
+}
+.app-links img {
+  width: 120px;
+  margin-right: 10px;
+}
+
+/* Social Media */
+.social-media {
+  text-align: center;
+  margin: 20px 0;
+}
+.social-media a {
+  color: #550000;
+  font-size: 18px;
+  margin: 0 10px;
+  text-decoration: none;
+}
+.social-media a:hover {
+  color: #990000;
+}
+
+/* Payment Methods */
+.payments {
+  text-align: center;
+  margin: 20px 0;
+}
+.payments img {
+  width: 60px;
+  margin: 0 5px;
+}
+
+/* Legal */
+.legal {
+  text-align: center;
+  font-size: 18px;
+  color: #888;
+}
+.legal a {
+  text-decoration: none;
+  color: #550000;
+}
+.legal a:hover {
+  text-decoration: underline;
+}
+.body-part {
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.earring-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1200px;
+}
+
+.earring-card {
+  position: relative;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.earring-card:hover {
+  transform: translateY(-5px);
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #c93d3d;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.earring-img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.earring-title {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.earring-price {
+  font-size: 18px;
+  color: #c93d3d;
+  font-weight: bold;
+}
+
+.stock-alert {
+  font-size: 14px;
+  color: #c93d3d;
+  margin-left: 5px;
+}
